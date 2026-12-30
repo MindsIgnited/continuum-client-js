@@ -5,7 +5,7 @@ import {GenericContainer, PullPolicy, StartedTestContainer, Wait} from 'testcont
  * unless CONTINUUM_GATEWAY_IMAGE names another one. Every test that starts a gateway starts it here, so
  * they all run the same build under the same rules.
  */
-export const GATEWAY_IMAGE = process.env.CONTINUUM_GATEWAY_IMAGE || 'mindsignited/continuum-gateway-server:3.1.0-SNAPSHOT'
+export const GATEWAY_IMAGE = process.env.CONTINUUM_GATEWAY_IMAGE || 'mindsignited/continuum-gateway-server:3.1.2-SNAPSHOT'
 
 /**
  * @param name to give the container, for tests that need to find it again; omitted for the shared gateway
